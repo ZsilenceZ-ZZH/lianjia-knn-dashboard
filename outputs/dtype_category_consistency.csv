@@ -1,0 +1,6 @@
+﻿字段,原始唯一值,category 类别数,频数一致,缺失一致,类别集合一致
+city,11,11,True,True,True
+community,40,40,True,True,True
+district,11,11,True,True,True
+floor,4,4,True,True,True
+subway_lines,7,7,True,True,True

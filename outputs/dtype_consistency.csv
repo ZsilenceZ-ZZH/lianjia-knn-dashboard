@@ -1,0 +1,7 @@
+﻿字段,优化前dtype,优化后dtype,优化前_sum,优化后_sum,绝对误差,相对误差,min一致,max一致
+bedrooms,int64,int8,40720.0,40720.0,0.0,0.0,True,True
+year_built,int64,int16,40068856.0,40068856.0,0.0,0.0,True,True
+area,float64,float32,1312559.5,1312559.4999189377,8.106231689453125e-05,6.175896551320626e-11,True,True
+monthly_rent,float64,float32,75118140.0,75118140.0,0.0,0.0,True,True
+unit_price,float64,float32,1143735.5,1143735.5000104904,1.049041748046875e-05,9.172065989443146e-12,True,True
+subway_distance,float64,float32,16528707.0,16528707.0,0.0,0.0,True,True

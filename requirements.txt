@@ -1,0 +1,8 @@
+# Streamlit Cloud 部署用依赖（app.py 运行所需）
+streamlit>=1.32
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+pyarrow>=14.0
