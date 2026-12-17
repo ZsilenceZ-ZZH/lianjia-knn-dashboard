@@ -51,8 +51,9 @@ Notebook 按 L1 → L5 顺序执行即可（工作目录为 `ipynb/`，相对路
 
 ## 在线体验（Streamlit Cloud）
 
-部署时 GitHub URL 填到 `app.py`：
+🔗 **在线地址：https://lianjia-knn-dashboard-zzh.streamlit.app/**
 
-`https://github.com/ZsilenceZ-ZZH/lianjia-knn-dashboard/blob/main/app.py`
+打开即可使用 5 个 Tab 平台（首页概览 / 城市分布 / KNN 推荐 / 全文检索 / 性能对比）。免费实例长时间无人访问会自动休眠，首次打开需等待数十秒唤醒。
 
-仓库地址：https://github.com/ZsilenceZ-ZZH/lianjia-knn-dashboard
+- 仓库地址：https://github.com/ZsilenceZ-ZZH/lianjia-knn-dashboard
+- Streamlit Cloud 部署入口（GitHub URL 填到 `app.py`）：https://github.com/ZsilenceZ-ZZH/lianjia-knn-dashboard/blob/main/app.py

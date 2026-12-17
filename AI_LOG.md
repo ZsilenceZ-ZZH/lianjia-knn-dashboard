@@ -38,7 +38,7 @@
 - **提示词**：请用 sklearn 的 StandardScaler + NearestNeighbors 写 KNN 相似房源推荐：特征 area 与 monthly_rent，对目标房源（重庆 华润悦府西区 59.7㎡ / 3100 元）取 Top-5 并剔除自身；再对比不标准化的推荐结果；把 k 改成 20 看第 20 名距离。另写一个单文件 Streamlit app.py，用 st.tabs 做 5 个 Tab（首页概览 / 城市分布 / KNN 推荐 / 全文检索 / 性能对比），侧边栏按城市、区域、月租筛选。
 - **AI 输出**：KNN 代码正确给出 Top-5（距离 0.0054~0.0207）；Streamlit 第一版用 matplotlib 画中文图（Streamlit Cloud 的 Linux 环境没有微软雅黑，中文会变方框），且检索只做了 unicode61 一种模式。
 - **人工核验**：本地启动 `streamlit run app.py` 逐页检查：发现 matplotlib 中文在云端会缺字体，改为原生 st.bar_chart / st.dataframe；自己对照 938 行的目标房源核对 Top-5 的面积/月租数值；验证检索 tab 切换 trigram 后「万科城」有结果。
-- **采信/修改**：采纳 KNN 方案；app 全部改为原生图表 + 双分词器切换（unicode61 / trigram），并计算 FTS5 与 LIKE 耗时在页面上显示。
+- **采信/修改**：采纳 KNN 方案；app 全部改为原生图表 + 双分词器切换（unicode61 / trigram），并计算 FTS5 与 LIKE 耗时在页面上显示；推送 GitHub 后在 Streamlit Community Cloud 部署上线：https://lianjia-knn-dashboard-zzh.streamlit.app/ 。
 
 ## 记录 6｜报告排版与数字核对（2026-12-17 · 实验报告 docx）
 
